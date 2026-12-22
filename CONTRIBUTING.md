@@ -1,5 +1,7 @@
 # Contributing
 
+Trying the tool for the first time? [Installation and usability feedback](https://github.com/phlppgdfry/storage-doctor/issues/new?template=usability.md) is welcome: tell us the step you tried, what you expected and where you got stuck. You can start with the credential-free fixture in the README. No new diagnostic scenario or cloud account is needed to improve the instructions.
+
 For an evaluation without the author’s environment, start with the [independent review packet](docs/review.md). For source development, start with `npm ci` and `npm run verify`. For a real local stack, follow README and run `npm run integration`.
 
 Keep one behavior per change. Define the protocol contract, preconditions and expected observation before writing an assertion. Reuse the SDK rather than introducing custom signing. Include a small regression case that would fail for the relevant defect; do not weaken checks merely to get a green run.
