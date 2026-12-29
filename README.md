@@ -40,7 +40,7 @@ npm ci
 node src/cli.js demo
 ```
 
-Open the printed `report.html` path. This starts a temporary loopback **protocol fixture**, uses synthetic credentials and stops it afterward. It needs no Docker or storage account. **It does not test Supabase or establish vendor compatibility.**
+Open the printed `report.html` path. Click a diagnostic row to expand its expected and observed result, cleanup status and request trace. The demo starts a temporary loopback **protocol fixture**, uses synthetic credentials and stops it afterward. It needs no Docker or storage account. **It does not test Supabase or establish vendor compatibility.**
 
 After installing a reviewed tarball in a separate directory, use `node_modules/.bin/storage-doctor demo`. Do not assume `npx storage-doctor` belongs to this project. [Installation validation](docs/validation.md).
 
